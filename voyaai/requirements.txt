@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+requests
+tensorflow
+google-generativeai
+reportlab
+python-dotenv

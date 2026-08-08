@@ -1,0 +1,70 @@
+{
+    "countries": [
+        "United States",
+        "Canada",
+        "United Kingdom",
+        "Germany",
+        "India",
+        "Australia",
+        "Japan",
+        "France"
+    ],
+    "travel_styles": [
+        "Solo",
+        "Couple",
+        "Family",
+        "Friends"
+    ],
+    "seasons": [
+        "Spring",
+        "Summer",
+        "Autumn",
+        "Winter"
+    ],
+    "crowd_levels": [
+        "Low",
+        "Medium",
+        "High"
+    ],
+    "interests": [
+        "Adventure",
+        "Nature",
+        "Beaches",
+        "Shopping",
+        "Food",
+        "Wildlife",
+        "Historical Places",
+        "Photography"
+    ],
+    "feature_mins": {
+        "age": 18.0,
+        "budget": 5803.653429534292,
+        "number_of_days": 2.0,
+        "number_of_travelers": 1.0,
+        "travel_month": 1.0
+    },
+    "feature_maxs": {
+        "age": 74.0,
+        "budget": 800000.0,
+        "number_of_days": 20.0,
+        "number_of_travelers": 7.0,
+        "travel_month": 12.0
+    },
+    "feature_cols": [
+        "age",
+        "country_encoded",
+        "travel_style_encoded",
+        "budget",
+        "number_of_days",
+        "number_of_travelers",
+        "travel_month",
+        "interest_Adventure",
+        "interest_Nature",
+        "interest_Beaches",
+        "interest_Shopping",
+        "interest_Food",
+        "interest_Wildlife",
+        "interest_Historical Places",
+        "interest_Photography"
+    ]
+}

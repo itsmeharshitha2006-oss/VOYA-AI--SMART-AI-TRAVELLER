@@ -1,0 +1,130 @@
+/* VoyaAI Custom Pastel Theme Stylesheet */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* Apply font family to entire body and Streamlit container */
+.stApp, .stMarkdown, div[data-testid="stMetric"], button {
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+/* Custom Background */
+.stApp {
+    background-color: #F8FAF9;
+    color: #2C3E50;
+}
+
+/* Sidebar Custom Styling */
+section[data-testid="stSidebar"] {
+    background-color: #EBF3F0 !important;
+    border-right: 1px solid #D5E5E0;
+}
+
+section[data-testid="stSidebar"] .stMarkdown {
+    color: #34495E;
+}
+
+/* Custom rounded containers/cards */
+div.card-container {
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(126, 188, 163, 0.05);
+    border: 1px solid #E5EFEA;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div.card-container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(126, 188, 163, 0.08);
+}
+
+/* Accent Card Top Borders */
+div.card-teal { border-top: 5px solid #7EBCA3; }
+div.card-coral { border-top: 5px solid #F2C1B6; }
+div.card-lavender { border-top: 5px solid #C7CEEA; }
+div.card-blue { border-top: 5px solid #A2C2E8; }
+
+/* Custom metrics design */
+div[data-testid="stMetric"] {
+    background-color: #F9FDFB;
+    border-radius: 12px;
+    padding: 12px 18px;
+    border: 1px solid #E5EFEA;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.01);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #7F8C8D !important;
+    font-weight: 500 !important;
+    font-size: 0.9rem !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #2C3E50 !important;
+    font-weight: 700 !important;
+    font-size: 1.8rem !important;
+}
+
+/* Custom buttons */
+button[kind="primary"], div.stButton > button {
+    background-color: #7EBCA3 !important;
+    color: white !important;
+    border-radius: 20px !important;
+    border: none !important;
+    padding: 8px 24px !important;
+    font-weight: 500 !important;
+    box-shadow: 0 4px 10px rgba(126, 188, 163, 0.2) !important;
+    transition: background-color 0.2s ease, transform 0.1s ease !important;
+}
+
+button[kind="primary"]:hover, div.stButton > button:hover {
+    background-color: #69A48D !important;
+    transform: scale(1.02);
+}
+
+button[kind="primary"]:active, div.stButton > button:active {
+    transform: scale(0.98);
+}
+
+/* Input Fields styling */
+input, select, textarea {
+    border-radius: 10px !important;
+    border: 1px solid #D5E5E0 !important;
+    background-color: #FAFCFB !important;
+    color: #2C3E50 !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #7EBCA3 !important;
+    box-shadow: 0 0 0 2px rgba(126, 188, 163, 0.15) !important;
+}
+
+/* Title colors and header adjustments */
+h1 {
+    color: #2C3E50;
+    font-weight: 700 !important;
+    font-size: 2.2rem !important;
+    margin-bottom: 20px !important;
+}
+
+h2 {
+    color: #34495E;
+    font-weight: 600 !important;
+    font-size: 1.6rem !important;
+    margin-top: 15px !important;
+    margin-bottom: 10px !important;
+}
+
+h3 {
+    color: #4A5B6B;
+    font-weight: 600 !important;
+    font-size: 1.25rem !important;
+}
+
+/* Style for Chat messages */
+.stChatMessage {
+    border-radius: 16px !important;
+    padding: 12px 18px !important;
+    margin-bottom: 10px !important;
+}
